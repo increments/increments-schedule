@@ -5,6 +5,7 @@ source 'https://rubygems.org'
 gemspec
 
 group :development, :test do
+  gem 'base64' # rubocop 0.x requires base64, which is no longer a default gem since Ruby 3.4
   gem 'rake', '~> 12.0'
   gem 'rspec', '~> 3.2'
   gem 'rubocop', '~> 0.52'
