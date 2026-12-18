@@ -42,5 +42,3 @@ def generate_readme
   erb = ERB.new(readme, nil, '-')
   erb.result(binding)
 end
-
-task ci: %w[spec rubocop readme:validate]
